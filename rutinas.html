@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+      <title>Rutinas de José - Carreto</title>
+        <link rel="stylesheet" href="styles.css" />
+          <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins&display=swap" rel="stylesheet">
+          </head>
+          <body>
+            <header class="gym-header">
+                <h1>💪 Rutinas de José | Carreto, Atlántico</h1>
+                    <button onclick="cerrarSesion()">Cerrar Sesión</button>
+                      </header>
+
+                        <main class="rutinas-container">
+                            <section class="rutina">
+                                  <h2>Lunes - Pecho y Tríceps</h2>
+                                        <ul>
+                                                <li>Press de banca – 4x12</li>
+                                                        <li>Fondos – 3x15</li>
+                                                                <li>Press inclinado – 4x10</li>
+                                                                        <li>Extensiones de tríceps – 3x12</li>
+                                                                              </ul>
+                                                                                  </section>
+
+                                                                                      <section class="rutina">
+                                                                                            <h2>Martes - Espalda y Bíceps</h2>
+                                                                                                  <ul>
+                                                                                                          <li>Dominadas – 4x10</li>
+                                                                                                                  <li>Remo con barra – 4x12</li>
+                                                                                                                          <li>Rizo con mancuernas – 3x12</li>
+                                                                                                                                </ul>
+                                                                                                                                    </section>
+
+                                                                                                                                        <section class="rutina">
+                                                                                                                                              <h2>Miércoles - Piernas</h2>
+                                                                                                                                                    <ul>
+                                                                                                                                                            <li>Sentadillas – 4x15</li>
+                                                                                                                                                                    <li>Peso muerto – 4x12</li>
+                                                                                                                                                                            <li>Zancadas – 3x20</li>
+                                                                                                                                                                                  </ul>
+                                                                                                                                                                                      </section>
+                                                                                                                                                                                        </main>
+
+                                                                                                                                                                                          <script>
+                                                                                                                                                                                              if (!localStorage.getItem("usuarioLogueado")) {
+                                                                                                                                                                                                    window.location.href = "login.html";
+                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                            function cerrarSesion() {
+                                                                                                                                                                                                                  localStorage.removeItem("usuarioLogueado");
+                                                                                                                                                                                                                        window.location.href = "login.html";
+                                                                                                                                                                                                                            }
+                                                                                                                                                                                                                              </script>
+                                                                                                                                                                                                                              </body>
+                                                                                                                                                                                                                              </html>
+                                                                                                                                                                                                                              
